@@ -1,0 +1,17 @@
+Dataset,Mode,Algorithm,TextSymbols,PatternCount,Matches,MedianTimeMs,AuxMemoryBytes
+arabic,bytes,KMP,23865720,2,3068,243.653000,96
+arabic,bytes,BMH,23865720,2,3068,163.413000,208
+arabic,bytes,std_search,23865720,2,3068,249.865000,0
+arabic,bytes,Aho_Corasick,23865720,2,3068,1330.043000,1736
+arabic,codepoints,KMP,13442554,2,3068,183.097000,48
+arabic,codepoints,BMH,13442554,2,3068,265.295000,144
+arabic,codepoints,std_search,13442554,2,3068,165.801000,0
+arabic,codepoints,Aho_Corasick,13442554,2,3068,658.855000,872
+english,bytes,KMP,11027794,2,202,103.419000,52
+english,bytes,BMH,11027794,2,202,217.494000,176
+english,bytes,std_search,11027794,2,202,83.714000,0
+english,bytes,Aho_Corasick,11027794,2,202,609.125000,920
+english,codepoints,KMP,11016690,2,202,95.047000,52
+english,codepoints,BMH,11016690,2,202,224.922000,176
+english,codepoints,std_search,11016690,2,202,88.344000,0
+english,codepoints,Aho_Corasick,11016690,2,202,606.914000,920
